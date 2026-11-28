@@ -224,3 +224,14 @@
     .legend.three .fig{font-size:24px;order:2;}
     .tally dd{font-size:24px;}
   }
+
+  /* ---------- testimonials page ---------- */
+  .hero p.sub{margin:16px auto 0;max-width:32em;color:var(--grey);font-size:18px;}
+  div.voice{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);
+            padding:28px;margin:0 0 16px;}
+  div.voice p{font-size:17px;margin:0 0 16px;}
+  div.voice p.by{font-family:var(--display);font-size:19px;color:var(--ox);margin:0;
+                 padding-top:16px;border-top:1px solid var(--line);}
+  div.voice p.by span{display:block;font-family:var(--sans);font-size:15px;color:var(--grey);margin-top:4px;}
+  div.voice em{font-style:italic;}
+  @media (max-width:560px){ div.voice{padding:20px;} }
